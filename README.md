@@ -1,0 +1,4 @@
+Nama   : Rafsania Dana Hamdana
+NIM    : 25030630022
+Kelas  : Matematika B
+TUGAS UAS APLIKASI KOMPUTER YANG MELIPUTI TUGAS PEKAN 2-14
